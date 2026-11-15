@@ -24,6 +24,7 @@ secrets.
 - Laura Ingalls Wilder, `Farmer Boy`
 - Jeanne DuPrau, `The City of Ember` (book one)
 - Jeanne DuPrau, `The People of Sparks` (book two)
+- Agatha Christie, `And Then There Were None` ([overview and production notes](docs/intros/and-then-there-were-none.md))
 
 ## Comparative Mysteries Included
 
@@ -61,6 +62,7 @@ The web player expects:
 - `audio/farmer-boy.mp3`
 - `audio/city-of-ember.mp3`
 - `audio/people-of-sparks.mp3`
+- `audio/and-then-there-were-none.mp3`
 - `audio/natural-experiments/apollo-11-artemis-ii.mp3`
 - `audio/natural-experiments/korea-japan-christianity.mp3`
 - `audio/natural-experiments/new-york-los-angeles-transit-cars.mp3`

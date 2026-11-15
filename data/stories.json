@@ -1831,5 +1831,111 @@
         "note": "Used to check the newcomers' training for independent life, sabotage, and Lina's continuing hope of finding the city she imagined. Review contains spoilers."
       }
     ]
+  },
+  {
+    "id": "and-then-there-were-none",
+    "title": "And Then There Were None",
+    "author": "Agatha Christie",
+    "lengthLabel": "dialogue intro",
+    "focus": "Ten people need someone to trust. Every explanation could be an excuse, and every frightened face could be misread.",
+    "audioSrc": "audio/and-then-there-were-none.mp3",
+    "scriptParagraphs": [
+      "Vera Claythorne expects a summer job on a private island. There is a beautiful house, a view of the sea—and no sign of her employers.",
+      "Did anyone actually meet the person who invited them?",
+      "In Agatha Christie's And Then There Were None, ten people gather: a secretary, a judge, a doctor, and others with respectable appearances.",
+      "They know why they came. They don't know why they were chosen.",
+      "Then a recorded voice accuses each of causing someone's death. Suddenly, everyone has something to explain.",
+      "And the person who sounds most convincing might just be the best at making excuses.",
+      "That is the difficulty, Audrey. Someone dies. More deaths follow a pattern in a nursery rhyme. A storm cuts them off from help.",
+      "You would want someone beside you. But you might be afraid to turn your back on them.",
+      "Yes, Paxten. Vera must decide whom to trust. People form alliances, challenge one another's stories, and search for evidence.",
+      "If someone is frightened, does that mean they're hiding something—or simply that they're frightened?",
+      "There is no trusted detective like Sherlock Holmes standing outside the circle of suspects. Everyone trying to solve the mystery could also be hiding something.",
+      "Can they think clearly enough to protect one another—or will fear make them believe whoever offers the easiest person to blame?"
+    ],
+    "dialogueSegments": [
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Vera Claythorne expects a summer job on a private island. There is a beautiful house, a view of the sea—and no sign of her employers."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Did anyone actually meet the person who invited them?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "In Agatha Christie's And Then There Were None, ten people gather: a secretary, a judge, a doctor, and others with respectable appearances."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "They know why they came. They don't know why they were chosen."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Then a recorded voice accuses each of causing someone's death. Suddenly, everyone has something to explain."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "And the person who sounds most convincing might just be the best at making excuses."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "That is the difficulty, Audrey. Someone dies. More deaths follow a pattern in a nursery rhyme. A storm cuts them off from help."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "You would want someone beside you. But you might be afraid to turn your back on them."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Yes, Paxten. Vera must decide whom to trust. People form alliances, challenge one another's stories, and search for evidence."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "If someone is frightened, does that mean they're hiding something—or simply that they're frightened?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "There is no trusted detective like Sherlock Holmes standing outside the circle of suspects. Everyone trying to solve the mystery could also be hiding something."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Can they think clearly enough to protect one another—or will fear make them believe whoever offers the easiest person to blame?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agatha Christie Limited, official novel description",
+        "url": "https://www.agathachristie.com/stories/and-then-there-were-none",
+        "note": "The island setup, absent hosts, occupations, accusations, and central mystery. The linked site includes material about adaptations beyond this introduction."
+      },
+      {
+        "label": "Agatha Christie Limited, opening extract",
+        "url": "https://agathachristie.imgix.net/news/Extract_AndThenThereWereNone_%C2%A9AgathaChristieLimited.pdf",
+        "note": "Vera's holiday secretarial job and expectations of the island house. The overview does not include the extract's details about her past."
+      },
+      {
+        "label": "Guthrie Theater, production page",
+        "url": "https://www.guthrietheater.org/whats-on/and-then-there-were-none/",
+        "note": "Recorded accusations, storm isolation, nursery-rhyme pattern, and current production information. Staging intensity remains unconfirmed by the published guidance checked here."
+      },
+      {
+        "label": "Agatha Christie Limited, official play description",
+        "url": "https://www.agathachristie.com/stories/and-then-there-were-none-play",
+        "note": "Confirms Christie's stage adaptation and the availability of alternative endings; neither ending is disclosed in the overview."
+      }
+    ]
   }
 ]
