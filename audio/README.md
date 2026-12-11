@@ -20,6 +20,7 @@ Expected files:
 - `diamond-of-darkhold.mp3`
 - `and-then-there-were-none.mp3`
 - `natural-experiments/apollo-11-artemis-ii.mp3`
+- `natural-experiments/federer-small-edges.mp3`
 - `natural-experiments/korea-japan-christianity.mp3`
 - `natural-experiments/new-york-los-angeles-transit-cars.mp3`
 - `natural-experiments/athens-sparta-societies.mp3`

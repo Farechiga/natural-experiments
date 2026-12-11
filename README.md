@@ -29,6 +29,7 @@ secrets.
 
 ## Comparative Mysteries Included
 
+- Roger Federer, `Why Did Federer Win 82% of Matches but Only 54% of Points?` ([script, calculation, and source notes](docs/investigations/federer-small-edges.md))
 - Apollo 11 and Artemis II, `Why Is Going Back to the Moon Still So Hard?` ([comparison and source notes](docs/investigations/apollo-11-artemis-ii.md))
 
 - Japan and South Korea, `Why Did Christianity Grow Differently in South Korea and Japan?`
@@ -66,6 +67,7 @@ The web player expects:
 - `audio/diamond-of-darkhold.mp3`
 - `audio/and-then-there-were-none.mp3`
 - `audio/natural-experiments/apollo-11-artemis-ii.mp3`
+- `audio/natural-experiments/federer-small-edges.mp3`
 - `audio/natural-experiments/korea-japan-christianity.mp3`
 - `audio/natural-experiments/new-york-los-angeles-transit-cars.mp3`
 - `audio/natural-experiments/athens-sparta-societies.mp3`

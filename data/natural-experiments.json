@@ -1,5 +1,197 @@
 [
   {
+    "id": "federer-small-edges",
+    "title": "Why Did Federer Win 82% of Matches but Only 54% of Points?",
+    "author": "Comparative mystery",
+    "lengthLabel": "investigation",
+    "focus": "A champion loses nearly half the points. Audrey and Paxten investigate how a small, repeated edge becomes many victories—and what might create that edge.",
+    "framing": "Compare Roger Federer’s career point and match success, then use a simplified tennis model to explore the gap. His opponents shared the rules, but were not equally strong or equally prepared. Facts checked December 11, 2026.",
+    "comparisonPoints": [
+      {
+        "label": "The verified numbers",
+        "detail": "ATP records 1,251 wins and 275 losses in tour-level singles: 81.98% of 1,526 matches. Its career total-points-won statistic is 54%, displayed to a whole percent, not a verified exact 54.000%."
+      },
+      {
+        "label": "The same sport, different opponents",
+        "detail": "Players faced each other on the same court under shared rules, alternating service games. Federer’s career combined different opponents, surfaces, ages, and health. Against Nadal, he won 16 of 40 matches, according to ITF; the overall 82% does not apply to every rival."
+      },
+      {
+        "label": "How repeated chances change the result",
+        "detail": "In a deliberately simplified model, a fixed, independent 54% chance on every point produces a 59.90% game-win chance and an 85.86% best-of-three match-win chance. It uses advantage games and seven-point tiebreaks at 6–6. It ignores serving advantages and does not reconstruct Federer’s career."
+      },
+      {
+        "label": "What might create the small edge?",
+        "detail": "Serve placement, anticipation, footwork, shot selection, health, and preparation are possible explanations to investigate. Having coaches and good nutrition does not establish equal resources, practice histories, or ability."
+      },
+      {
+        "label": "A firsthand clue, not causal proof",
+        "detail": "At Dartmouth, Federer described hard practice, learning to control his temper, and refocusing after a point. His testimony does not establish that rivals lacked those habits. Matched comparisons and skill-specific evidence would help test these explanations."
+      }
+    ],
+    "reveal": {
+      "label": "A small point advantage can become a large match advantage",
+      "detail": "Federer won about 82% of career singles matches while ATP reports 54% of points. Repeated opportunities and scoring rules can amplify a steady advantage without an added ability to win crucial points. The percentages alone cannot identify the skills or circumstances that produced his edge."
+    },
+    "audioSrc": "audio/natural-experiments/federer-small-edges.mp3",
+    "scriptParagraphs": [
+      "Watch Roger Federer glide across a tennis court. A serve lands near the line. A forehand slips past his opponent. He looks almost untouchable. Now imagine that, between all those beautiful shots, he loses nearly half the points.",
+      "Nearly half? Then how did he keep winning?",
+      "The ATP, which runs the men's professional tour, records twelve hundred fifty-one singles victories and two hundred seventy-five defeats. That is about eighty-two percent of his matches. Its career statistics report fifty-four percent of points won, rounded to a whole percent. Federer also used that number in his Dartmouth graduation speech.",
+      "Fifty-four percent of points. Eighty-two percent of matches. Those are very different scoreboards.",
+      "They measure different things. Picture a hundred points: fifty-four for Federer, forty-six for his opponents. That puts him four points above an even split, and eight ahead of the other side. Small on paper. Hard to achieve against professionals.",
+      "Were the other players just much worse?",
+      "They played under the same rules, on the same court, taking turns serving. But they were not equally strong. His career mixed opponents, surfaces, injuries, and ages. Against Rafael Nadal, the International Tennis Federation records sixteen wins and twenty-four losses. Eighty-two percent was his overall record, not his record against every great rival.",
+      "All right. Even so, how does a small point advantage become so many match wins?",
+      "One lucky shot can win a point. A whole match asks you to keep succeeding. In a standard game, you need at least four points and a lead of two. Games build into sets. In a best-of-three match, you must win two sets. All those repeated chances give a consistent advantage room to show itself.",
+      "Like racing once, compared with racing again and again?",
+      "Yes. Here is a deliberately simplified tennis calculation. Give one player a fifty-four percent chance on every point. The last point never changes the next one's chances; even serving changes nothing. Using ordinary games and sets with seven-point tiebreaks, that player wins about sixty percent of games and eighty-six percent of best-of-three matches.",
+      "Eighty-six, not Federer's eighty-two. So your imaginary player is not actually Federer.",
+      "Correct. Real chances change with the server, opponent, surface, and day. His career also mixed match lengths. The calculation explains how a steady edge can grow into many victories. It does not reconstruct his career from one average.",
+      "Another suspect: maybe he just won the important points.",
+      "Some points do change the match's outlook more than others. But our imaginary player has no special powers at crucial moments, and still wins far more matches than points. These two career percentages cannot tell us whether Federer was unusually good under pressure.",
+      "Then where did his little advantage come from? Didn't the other players have coaches and good food too?",
+      "Access is not sameness. Players can differ in coaching quality, health, money, years of practice, and physical gifts. Even with similar support, could one place a serve more precisely? Notice an opponent's movement sooner? Get his feet ready earlier? Choose a safer shot when stretched wide? Those are clues we could investigate, not answers proved by the scoreboard.",
+      "I'd compare their serves and mistakes against similar opponents, on the same surface. Otherwise we might blame the wrong thing.",
+      "And look for changes after a particular skill improved. Federer offered another clue at Dartmouth: he described learning to control his temper, working hard away from spectators, and leaving a finished point behind so he could concentrate on the next. That is his account of his habits, not proof that his rivals lacked them.",
+      "So even a champion has to keep beginning again after missing.",
+      "Again and again. This is a comparison and a mathematical demonstration, not a controlled natural experiment. It leaves us with two questions: what small advantage can someone repeat, and how do the rules turn that advantage into the result we notice?"
+    ],
+    "dialogueSegments": [
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Watch Roger Federer glide across a tennis court. A serve lands near the line. A forehand slips past his opponent. He looks almost untouchable. Now imagine that, between all those beautiful shots, he loses nearly half the points."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "Nearly half? Then how did he keep winning?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "The ATP, which runs the men's professional tour, records twelve hundred fifty-one singles victories and two hundred seventy-five defeats. That is about eighty-two percent of his matches. Its career statistics report fifty-four percent of points won, rounded to a whole percent. Federer also used that number in his Dartmouth graduation speech."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Fifty-four percent of points. Eighty-two percent of matches. Those are very different scoreboards."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "They measure different things. Picture a hundred points: fifty-four for Federer, forty-six for his opponents. That puts him four points above an even split, and eight ahead of the other side. Small on paper. Hard to achieve against professionals."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "Were the other players just much worse?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "They played under the same rules, on the same court, taking turns serving. But they were not equally strong. His career mixed opponents, surfaces, injuries, and ages. Against Rafael Nadal, the International Tennis Federation records sixteen wins and twenty-four losses. Eighty-two percent was his overall record, not his record against every great rival."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "All right. Even so, how does a small point advantage become so many match wins?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "One lucky shot can win a point. A whole match asks you to keep succeeding. In a standard game, you need at least four points and a lead of two. Games build into sets. In a best-of-three match, you must win two sets. All those repeated chances give a consistent advantage room to show itself."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "Like racing once, compared with racing again and again?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Yes. Here is a deliberately simplified tennis calculation. Give one player a fifty-four percent chance on every point. The last point never changes the next one's chances; even serving changes nothing. Using ordinary games and sets with seven-point tiebreaks, that player wins about sixty percent of games and eighty-six percent of best-of-three matches."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Eighty-six, not Federer's eighty-two. So your imaginary player is not actually Federer."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Correct. Real chances change with the server, opponent, surface, and day. His career also mixed match lengths. The calculation explains how a steady edge can grow into many victories. It does not reconstruct his career from one average."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Another suspect: maybe he just won the important points."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Some points do change the match's outlook more than others. But our imaginary player has no special powers at crucial moments, and still wins far more matches than points. These two career percentages cannot tell us whether Federer was unusually good under pressure."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "Then where did his little advantage come from? Didn't the other players have coaches and good food too?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Access is not sameness. Players can differ in coaching quality, health, money, years of practice, and physical gifts. Even with similar support, could one place a serve more precisely? Notice an opponent's movement sooner? Get his feet ready earlier? Choose a safer shot when stretched wide? Those are clues we could investigate, not answers proved by the scoreboard."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "I'd compare their serves and mistakes against similar opponents, on the same surface. Otherwise we might blame the wrong thing."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "And look for changes after a particular skill improved. Federer offered another clue at Dartmouth: he described learning to control his temper, working hard away from spectators, and leaving a finished point behind so he could concentrate on the next. That is his account of his habits, not proof that his rivals lacked them."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "So even a champion has to keep beginning again after missing."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Again and again. This is a comparison and a mathematical demonstration, not a controlled natural experiment. It leaves us with two questions: what small advantage can someone repeat, and how do the rules turn that advantage into the result we notice?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ATP, Roger Federer career statistics",
+        "url": "https://www.atptour.com/en/players/roger-federer/f324/player-stats?surface=all&year=all",
+        "note": "Career singles record of 1,251–275 and displayed total points won of 54%. The percentage is published rounded; raw point totals were not independently reconstructed."
+      },
+      {
+        "label": "Dartmouth, Roger Federer's 2024 commencement address",
+        "url": "https://home.dartmouth.edu/news/2024/06/2024-commencement-address-roger-federer",
+        "note": "Original transcript, June 9, 2024. Federer cites 1,526 matches and 54% of points, and describes practice, learning emotional control, and refocusing after a point. Personal testimony, not a controlled comparison with rivals."
+      },
+      {
+        "label": "International Tennis Federation, Roger Federer by the numbers",
+        "url": "https://www.world.tennis/en/news-and-media/articles/roger-federer-by-the-numbers/",
+        "note": "Official September 2022 career summary; Federer finished 16–24 against Nadal and 23–27 against Djokovic. The episode uses the Nadal record to qualify the overall career comparison."
+      },
+      {
+        "label": "International Tennis Federation, 2026 Rules of Tennis",
+        "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+        "note": "Rules 5–7 describe advantage games, tiebreak sets, and best-of-three or best-of-five matches. The model selects seven-point tiebreaks in every set; it is not a reconstruction of all historical tournament formats."
+      },
+      {
+        "label": "Newton and Keller, Probability of Winning at Tennis I: Theory and Data (2005)",
+        "url": "https://www.cis.upenn.edu/~bhusnur4/cit592_fall2013/NeKe2005.pdf",
+        "note": "Original research computing game, set, and match probabilities from independent point probabilities, with separate serving probabilities in its general formulation and discussion of limits. Supports the modeling method; numerical examples here were calculated separately."
+      }
+    ]
+  },
+  {
     "id": "apollo-11-artemis-ii",
     "title": "Why Is Going Back to the Moon Still So Hard?",
     "author": "Comparative mystery",
