@@ -28,7 +28,8 @@
     "audio:minneapolis-milwaukee-biking": "node scripts/generate-audio.mjs --collection natural-experiments --story minneapolis-milwaukee-biking",
     "audio:left-handed-sports": "node scripts/generate-audio.mjs --collection natural-experiments --story left-handed-elite-sports-roles",
     "audio:moon": "node scripts/generate-audio.mjs --collection natural-experiments --story apollo-11-artemis-ii",
-    "audio:christie": "node scripts/generate-audio.mjs --story and-then-there-were-none"
+    "audio:christie": "node scripts/generate-audio.mjs --story and-then-there-were-none",
+    "audio:darkhold": "node scripts/generate-audio.mjs --story diamond-of-darkhold"
   },
   "engines": {
     "node": ">=20"

@@ -1833,6 +1833,123 @@
     ]
   },
   {
+    "id": "diamond-of-darkhold",
+    "title": "The Diamond of Darkhold",
+    "author": "Jeanne DuPrau",
+    "lengthLabel": "dialogue intro",
+    "focus": "Ember, book four: Lina and Doon return to their old home, where captivity and separation test their friendship, courage, and kindness.",
+    "audioSrc": "audio/diamond-of-darkhold.mp3",
+    "scriptParagraphs": [
+      "Lina and Doon helped their people escape the dying city of Ember. But in their new home, Sparks, winter brings hunger and cold. The people they love are still struggling.",
+      "They want to help. In Jeanne DuPrau's The Diamond of Darkhold, the fourth Ember book, Doon finds a damaged book hinting at something valuable left underground.",
+      "He and Lina decide to return to Ember. They remember when its streets were full of people. Can you miss a place you were so desperate to leave?",
+      "Ember was home. Lina once ran through it delivering messages. Going back means seeing what has become of the life they lost.",
+      "But the city is not empty. A family called the Troggs has moved in—and they take Doon prisoner. They want to keep Ember for themselves. Doon could tell other people where they are.",
+      "How can Lina go for help when it means leaving Doon behind? She must face the journey without him. He must find a way out without her.",
+      "Doon's father has warned him what anger can lead to. Now, trapped and frightened, Doon has to choose how to treat the people around him. Can you be kind to someone and still refuse to do what they want?",
+      "Each must act without knowing whether the other is safe. Can they find their way back to each other—and bring hope home to the people waiting for them?"
+    ],
+    "dialogueSegments": [
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Lina and Doon helped their people escape the dying city of Ember. But in their new home, Sparks, winter brings hunger and cold. The people they love are still struggling."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Do they feel responsible for fixing everything?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "They want to help, Audrey. In Jeanne DuPrau's The Diamond of Darkhold, the fourth Ember book, Doon finds a damaged book hinting at something valuable left underground."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "He and Lina decide to return to Ember. They remember when its streets were full of people."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "Can you miss a place you were so desperate to leave?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Ember was home, Paxten. Lina once ran through it delivering messages. Going back means seeing what has become of the life they lost."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "But the city isn't empty. A family called the Troggs has moved in—and they take Doon prisoner."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "What gives them the right to keep him there?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "They want to keep Ember for themselves. Doon could tell other people where they are."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "How can Lina go for help when it means leaving Doon behind?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "She must face the journey without him. He must find a way out without her."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Doon's father has warned him what anger can lead to. Now, trapped and frightened, Doon has to choose how to treat the people around him."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Can you be kind to someone and still refuse to do what they want?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Each must act without knowing whether the other is safe."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Can they find their way back to each other—and bring hope home to the people waiting for them?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Penguin Random House, The Diamond of Darkhold",
+        "url": "https://www.penguinrandomhouse.com/books/44102/the-diamond-of-darkhold-by-jeanne-duprau/",
+        "note": "Publisher description supports the harsh winter in Sparks, Doon's discovery, their return to Ember, and the wish to help their people."
+      },
+      {
+        "label": "Random House, Educators' Guide to Jeanne DuPrau's Books",
+        "url": "https://assetbucketpublic.7169.prh.com/9780/593/643/808/sales-assets/9780593643808_9780593643808_EducatorGuide_1.pdf",
+        "note": "The Diamond of Darkhold section, pages 14–15, supports the damaged book, the Trogg family's capture of Doon and fear of losing control of Ember, his father's warning about anger, and the importance of kindness. Earlier sections establish Lina's messenger work. Contains series spoilers."
+      },
+      {
+        "label": "Kirkus, The Diamond of Darkhold audiobook review",
+        "url": "https://www.kirkusreviews.com/audiobook-reviews/jeanne-duprau/the-diamond-of-darkhold/",
+        "note": "Confirms the separation: Doon is taken prisoner and Lina must go for help. Contains setup and conflict spoilers."
+      },
+      {
+        "label": "Random House, The Books of Ember educators' guide",
+        "url": "https://images.penguinrandomhouse.com/promo_image/9780375822735_3490.pdf",
+        "note": "Supports winter scarcity and the development of Lina and Doon's friendship, mutual understanding, and reliance on one another. Contains series spoilers."
+      }
+    ]
+  },
+  {
     "id": "and-then-there-were-none",
     "title": "And Then There Were None",
     "author": "Agatha Christie",

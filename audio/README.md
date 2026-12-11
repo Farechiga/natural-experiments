@@ -17,6 +17,7 @@ Expected files:
 - `farmer-boy.mp3`
 - `city-of-ember.mp3`
 - `people-of-sparks.mp3`
+- `diamond-of-darkhold.mp3`
 - `and-then-there-were-none.mp3`
 - `natural-experiments/apollo-11-artemis-ii.mp3`
 - `natural-experiments/korea-japan-christianity.mp3`

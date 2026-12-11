@@ -24,6 +24,7 @@ secrets.
 - Laura Ingalls Wilder, `Farmer Boy`
 - Jeanne DuPrau, `The City of Ember` (book one)
 - Jeanne DuPrau, `The People of Sparks` (book two)
+- Jeanne DuPrau, `The Diamond of Darkhold` (book four; [script and source notes](docs/intros/diamond-of-darkhold.md))
 - Agatha Christie, `And Then There Were None` ([overview and production notes](docs/intros/and-then-there-were-none.md))
 
 ## Comparative Mysteries Included
@@ -62,6 +63,7 @@ The web player expects:
 - `audio/farmer-boy.mp3`
 - `audio/city-of-ember.mp3`
 - `audio/people-of-sparks.mp3`
+- `audio/diamond-of-darkhold.mp3`
 - `audio/and-then-there-were-none.mp3`
 - `audio/natural-experiments/apollo-11-artemis-ii.mp3`
 - `audio/natural-experiments/korea-japan-christianity.mp3`
