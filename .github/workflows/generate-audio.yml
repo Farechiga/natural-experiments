@@ -1,6 +1,10 @@
 name: Generate ElevenLabs Audio
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/investigations/sun-moon-two-giants.md'
   workflow_dispatch:
     inputs:
       collection:
@@ -35,6 +39,7 @@ on:
           - and-then-there-were-none
           - apollo-11-artemis-ii
           - federer-small-edges
+          - sun-moon-two-giants
           - korea-japan-christianity
       voice_id:
         description: ElevenLabs voice ID
@@ -75,13 +80,21 @@ jobs:
         run: npm run validate
 
       - name: Generate audio
-        run: node scripts/generate-audio.mjs --collection "${{ inputs.collection }}" --story "${{ inputs.story }}" --voice "${{ inputs.voice_id }}"
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && [ -s "audio/natural-experiments/sun-moon-two-giants.mp3" ]; then
+            echo "The Sun and Moon recording already exists; skipping automatic regeneration."
+            exit 0
+          fi
+          node scripts/generate-audio.mjs --collection "$RECORD_COLLECTION" --story "$RECORD_STORY" --voice "$RECORD_VOICE"
         env:
+          RECORD_COLLECTION: ${{ github.event_name == 'push' && 'natural-experiments' || inputs.collection }}
+          RECORD_STORY: ${{ github.event_name == 'push' && 'sun-moon-two-giants' || inputs.story }}
+          RECORD_VOICE: ${{ inputs.voice_id || 'JBFqnCBsd6RMkjVDRZzb' }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_MODEL_ID: eleven_v4
           ELEVENLABS_DIALOGUE_MODEL_ID: eleven_v4
-          ELEVENLABS_AUDREY_VOICE_ID: ${{ inputs.audrey_voice_id }}
-          ELEVENLABS_PAXTEN_VOICE_ID: ${{ inputs.paxten_voice_id }}
+          ELEVENLABS_AUDREY_VOICE_ID: ${{ inputs.audrey_voice_id || 'jkUnCsbErmJrcbWk1Hmh' }}
+          ELEVENLABS_PAXTEN_VOICE_ID: ${{ inputs.paxten_voice_id || 'XXphLKNRxvJ1Qa95KBhX' }}
           ELEVENLABS_OUTPUT_FORMAT: mp3_44100_128
 
       - name: Commit generated audio

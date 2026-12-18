@@ -30,7 +30,8 @@
     "audio:moon": "node scripts/generate-audio.mjs --collection natural-experiments --story apollo-11-artemis-ii",
     "audio:christie": "node scripts/generate-audio.mjs --story and-then-there-were-none",
     "audio:darkhold": "node scripts/generate-audio.mjs --story diamond-of-darkhold",
-    "audio:federer": "node scripts/generate-audio.mjs --collection natural-experiments --story federer-small-edges"
+    "audio:federer": "node scripts/generate-audio.mjs --collection natural-experiments --story federer-small-edges",
+    "audio:sun-moon": "node scripts/generate-audio.mjs --collection natural-experiments --story sun-moon-two-giants"
   },
   "engines": {
     "node": ">=20"
