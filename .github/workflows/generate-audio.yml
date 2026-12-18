@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'docs/investigations/sun-moon-two-giants.md'
+      - 'docs/investigations/ants-wild-mammals-birds.md'
   workflow_dispatch:
     inputs:
       collection:
@@ -40,6 +41,7 @@ on:
           - apollo-11-artemis-ii
           - federer-small-edges
           - sun-moon-two-giants
+          - ants-wild-mammals-birds
           - korea-japan-christianity
       voice_id:
         description: ElevenLabs voice ID
@@ -63,6 +65,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Set up Node
         uses: actions/setup-node@v4
@@ -81,14 +85,27 @@ jobs:
 
       - name: Generate audio
         run: |
-          if [ "$GITHUB_EVENT_NAME" = "push" ] && [ -s "audio/natural-experiments/sun-moon-two-giants.mp3" ]; then
-            echo "The Sun and Moon recording already exists; skipping automatic regeneration."
-            exit 0
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            if ! git cat-file -e "$BEFORE_SHA^{commit}" 2>/dev/null; then
+              git fetch --depth=1 origin "$BEFORE_SHA"
+            fi
+            CHANGED="$(git diff --name-only "$BEFORE_SHA" "$GITHUB_SHA")"
+            for story in sun-moon-two-giants ants-wild-mammals-birds; do
+              if printf '%s\n' "$CHANGED" | grep -Fxq "docs/investigations/$story.md"; then
+                if [ -s "audio/natural-experiments/$story.mp3" ]; then
+                  echo "Recording for $story already exists; skipping."
+                else
+                  node scripts/generate-audio.mjs --collection natural-experiments --story "$story" --voice "$RECORD_VOICE"
+                fi
+              fi
+            done
+          else
+            node scripts/generate-audio.mjs --collection "$RECORD_COLLECTION" --story "$RECORD_STORY" --voice "$RECORD_VOICE"
           fi
-          node scripts/generate-audio.mjs --collection "$RECORD_COLLECTION" --story "$RECORD_STORY" --voice "$RECORD_VOICE"
         env:
-          RECORD_COLLECTION: ${{ github.event_name == 'push' && 'natural-experiments' || inputs.collection }}
-          RECORD_STORY: ${{ github.event_name == 'push' && 'sun-moon-two-giants' || inputs.story }}
+          BEFORE_SHA: ${{ github.event.before }}
+          RECORD_COLLECTION: ${{ inputs.collection }}
+          RECORD_STORY: ${{ inputs.story }}
           RECORD_VOICE: ${{ inputs.voice_id || 'JBFqnCBsd6RMkjVDRZzb' }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_MODEL_ID: eleven_v4
