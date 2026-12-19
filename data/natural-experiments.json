@@ -1,5 +1,232 @@
 [
   {
+    "id": "sun-moon-two-giants",
+    "title": "Why Does the Moon Make Stronger Tides Than the Sun?",
+    "author": "Comparative mystery",
+    "lengthLabel": "investigation",
+    "focus": "The Sun pulls Earth much harder, yet the nearby Moon has the stronger tidal effect. Audrey and Paxten investigate what “stronger” really measures.",
+    "framing": "Compare two bodies acting on the same Earth: similar apparent disks conceal very different masses and distances. The mystery is why the stronger overall attraction produces the weaker tidal effect. Facts checked December 18, 2026.",
+    "comparisonPoints": [
+      {
+        "label": "The same viewpoint",
+        "detail": "Seen from Earth, the Sun and Moon have nearly equal apparent diameters. NASA explains that the Sun is roughly 400 times wider and roughly 400 times farther away."
+      },
+      {
+        "label": "The obvious favorite",
+        "detail": "The Sun has about 27 million times the Moon’s mass. NOAA reports that its gravitational attraction on Earth is about 178 times stronger."
+      },
+      {
+        "label": "A different measure reverses the result",
+        "detail": "The Moon’s tide-generating effect is about 2.2 times the Sun’s. Tides respond to differences in gravitational attraction across Earth, not merely to the attraction on the whole planet."
+      },
+      {
+        "label": "What distance changes",
+        "detail": "The nearby Moon produces a larger difference in pull between Earth’s near side, center, and far side. The much more distant Sun pulls strongly but more evenly across Earth’s width."
+      },
+      {
+        "label": "A pattern we can investigate",
+        "detail": "Tidal ranges tend to increase around new and full moons and decrease around quarter moons. Compare the same location over time and consider weather, ocean depth, and coastlines; the Moon’s overhead position alone does not give the time of high tide."
+      }
+    ],
+    "reveal": {
+      "label": "The strongest pull is not the strongest stretch",
+      "detail": "The Sun’s overall attraction is roughly 178 times stronger, yet the Moon has more than twice the tidal effect. Distance determines how much gravity changes from one part of Earth to another. The comparison is between physical effects, not between observed tide heights at every beach."
+    },
+    "audioSrc": "audio/natural-experiments/sun-moon-two-giants.mp3",
+    "scriptParagraphs": [
+      "In a photograph of a total eclipse, the Moon fits over the Sun like a lid. Two circles, almost exactly the same size. One hides the other, and daytime briefly darkens.",
+      "The little Moon can make a whole star disappear.",
+      "From where we're standing. I suspect the photograph is hiding something too.",
+      "Distance, Audrey. NASA explains that the Sun is about four hundred times wider than the Moon, but also about four hundred times farther away. Those enormous differences nearly cancel in the view from Earth.",
+      "Like my thumb hiding a mountain. The mountain is still enormous. My thumb just has a better seat.",
+      "Now bring those two circles to the seaside. You leave your shoes on dry sand. Hours later, the tide has crept toward them. Both the Sun and Moon help move that water. Which one would you expect to matter more?",
+      "The Sun. Unless the Moon has something else hidden up its sleeve.",
+      "The Sun has about twenty-seven million times the Moon's mass. And NOAA, America's ocean and atmosphere agency, says its gravitational pull on Earth is about one hundred seventy-eight times stronger.",
+      "I feel quite comfortable with my answer.",
+      "Yet the Moon's tide-making effect is more than twice the Sun's.",
+      "Oh. I think our shoes are getting wet while we work this out.",
+      "Wait. If the Sun pulls harder, how can the Moon make the stronger tide?",
+      "We need to examine what gets pulled. Imagine three dots: one on the side of Earth nearest the Moon, one at Earth's center, and one on the far side. The Moon pulls all three. But the nearest dot feels the strongest pull. The middle feels less. The farthest feels least.",
+      "So the Moon doesn't just pull on the water. It pulls on the ground under our shoes too?",
+      "Yes, Paxten. Earth itself is moving. Compared with its center, the near-side water is pulled ahead, toward the Moon. The far-side water lags behind. That difference tends to stretch the ocean along the Earth–Moon line. Earth's own gravity holds everything together.",
+      "Then a big pull that moves everything together would not stretch it very much.",
+      "Exactly. Think of moving a blanket by sliding the whole thing across a bed. Now hold one end and pull the other. Moving and stretching are different jobs. Gravity isn't a hand holding a blanket, but the distinction helps us see what to measure.",
+      "Does the Sun pull our three dots almost the same way?",
+      "Much more evenly across Earth's width. Its pull is powerful, but it comes from so far away. The nearby Moon produces a larger difference from one side of Earth to the other. That is the clue. Tides respond to those differences in gravity.",
+      "So we should compare the unevenness of the pull, not just its strength. But does the Sun still get a say?",
+      "It does. Around new and full moons, the Sun, Earth, and Moon line up, and their tidal effects reinforce each other. High and low tides tend to be farther apart in height. Around the quarter moons, the effects partly oppose each other, and that height difference tends to shrink.",
+      "Could we watch the same beach through a month and look for that pattern?",
+      "We could compare its tide records. Keep the place the same, and note the Moon's phase, wind, and storms. Bays and ocean depth also shape how the water moves. A real coastline is much more complicated than our three dots, so the Moon being overhead doesn't mean high tide happens right then.",
+      "First we guessed from size. Then from pulling strength. We needed to ask what actually changes the water's shape.",
+      "The Moon can be out of sight and still leave a mark on the beach.",
+      "A line of wet sand, made partly by a world far away. This is a comparison explained by physics; tracking tides lets us test its predictions. Next time a smaller object has a bigger effect, ask: what should we measure besides its size?"
+    ],
+    "dialogueSegments": [
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "In a photograph of a total eclipse, the Moon fits over the Sun like a lid. Two circles, almost exactly the same size. One hides the other, and daytime briefly darkens."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "The little Moon can make a whole star disappear."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "From where we're standing. I suspect the photograph is hiding something too."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Distance, Audrey. NASA explains that the Sun is about four hundred times wider than the Moon, but also about four hundred times farther away. Those enormous differences nearly cancel in the view from Earth."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "Like my thumb hiding a mountain. The mountain is still enormous. My thumb just has a better seat."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Now bring those two circles to the seaside. You leave your shoes on dry sand. Hours later, the tide has crept toward them. Both the Sun and Moon help move that water. Which one would you expect to matter more?"
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "The Sun. Unless the Moon has something else hidden up its sleeve."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "The Sun has about twenty-seven million times the Moon's mass. And NOAA, America's ocean and atmosphere agency, says its gravitational pull on Earth is about one hundred seventy-eight times stronger."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "I feel quite comfortable with my answer."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Yet the Moon's tide-making effect is more than twice the Sun's."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "Oh. I think our shoes are getting wet while we work this out."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Wait. If the Sun pulls harder, how can the Moon make the stronger tide?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "We need to examine what gets pulled. Imagine three dots: one on the side of Earth nearest the Moon, one at Earth's center, and one on the far side. The Moon pulls all three. But the nearest dot feels the strongest pull. The middle feels less. The farthest feels least."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "So the Moon doesn't just pull on the water. It pulls on the ground under our shoes too?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Yes, Paxten. Earth itself is moving. Compared with its center, the near-side water is pulled ahead, toward the Moon. The far-side water lags behind. That difference tends to stretch the ocean along the Earth–Moon line. Earth's own gravity holds everything together."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Then a big pull that moves everything together would not stretch it very much."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Exactly. Think of moving a blanket by sliding the whole thing across a bed. Now hold one end and pull the other. Moving and stretching are different jobs. Gravity isn't a hand holding a blanket, but the distinction helps us see what to measure."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "Does the Sun pull our three dots almost the same way?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Much more evenly across Earth's width. Its pull is powerful, but it comes from so far away. The nearby Moon produces a larger difference from one side of Earth to the other. That is the clue. Tides respond to those differences in gravity."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "So we should compare the unevenness of the pull, not just its strength. But does the Sun still get a say?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "It does. Around new and full moons, the Sun, Earth, and Moon line up, and their tidal effects reinforce each other. High and low tides tend to be farther apart in height. Around the quarter moons, the effects partly oppose each other, and that height difference tends to shrink."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "Could we watch the same beach through a month and look for that pattern?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "We could compare its tide records. Keep the place the same, and note the Moon's phase, wind, and storms. Bays and ocean depth also shape how the water moves. A real coastline is much more complicated than our three dots, so the Moon being overhead doesn't mean high tide happens right then."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "First we guessed from size. Then from pulling strength. We needed to ask what actually changes the water's shape."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "The Moon can be out of sight and still leave a mark on the beach."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "A line of wet sand, made partly by a world far away. This is a comparison explained by physics; tracking tides lets us test its predictions. Next time a smaller object has a bigger effect, ask: what should we measure besides its size?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA, Eclipses and the Moon",
+        "url": "https://science.nasa.gov/moon/eclipses/",
+        "note": "Approximately 400-fold diameter and distance ratios explain the nearly equal apparent sizes. Total eclipses temporarily obscure the solar disk from a limited region of Earth."
+      },
+      {
+        "label": "NOAA JetStream, Tides",
+        "url": "https://www.noaa.gov/jetstream/ocean/tides",
+        "note": "The Sun’s attraction on Earth is about 178 times the Moon’s, while the Moon’s tide-generating effect is over twice the Sun’s. These are different measures, not local tide-height ratios."
+      },
+      {
+        "label": "NOAA, Understanding Tides, Steacy D. Hicks (2006)",
+        "url": "https://tidesandcurrents.noaa.gov/publications/Understanding_Tides_by_Steacy_finalFINAL11_30.pdf",
+        "note": "Chapters 3 and 5 explain tide-generating forces as differences from attraction at Earth’s center. Supports the three-dot explanation and the distinction between overall motion and relative motion."
+      },
+      {
+        "label": "NOAA, Mass, distance, and tide-generating forces",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/media/supp_tide02.html",
+        "note": "Rounded Sun/Moon ratios: 27 million in mass and 390 in distance; inverse-cube scaling of tidal influence. Basis for the arithmetic in the notes."
+      },
+      {
+        "label": "NOAA, Tidal Variations: Position and Distance",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides06_variations.html",
+        "note": "Larger tidal ranges around new/full moons and smaller ranges around quarter moons. These patterns also depend on changing distances and local response."
+      },
+      {
+        "label": "NOAA, Are tides higher when the Moon is directly overhead?",
+        "url": "https://oceanservice.noaa.gov/facts/moon-tide.html",
+        "note": "Ocean depth, coastlines, and propagation delays prevent a simple overhead-Moon rule for local high tide. A station’s records must be interpreted in their geographic setting."
+      }
+    ]
+  },
+  {
     "id": "ants-wild-mammals-birds",
     "title": "Why Do Tiny Ants Outweigh All Wild Mammals and Birds Combined?",
     "author": "Comparative mystery",
@@ -365,333 +592,6 @@
         "label": "USCCB, Proverbs 6:6–8",
         "url": "https://bible.usccb.org/bible/proverbs/6",
         "note": "Scriptural invitation to learn wisdom from ants' industriousness. Cultural and spiritual context, not an ecological measurement."
-      }
-    ]
-  },
-  {
-    "id": "sun-moon-two-giants",
-    "title": "Why Do the Sun and Moon Look the Same Size but Behave So Differently?",
-    "author": "Comparative mystery",
-    "lengthLabel": "investigation",
-    "focus": "Two almost identical circles in our sky conceal an extraordinary difference in scale—and one tiny shadow opens a natural laboratory.",
-    "framing": "The Sun and full Moon look nearly the same diameter from Earth. Their actual sizes, distances, light, gravity, and tide-making effects are radically different. How can that happen, and what can their temporary alignment reveal?",
-    "comparisonPoints": [
-      {
-        "label": "Apparent size",
-        "detail": "Each disk is about half a degree across in Earth's sky, though both vary in apparent size."
-      },
-      {
-        "label": "Actual scale",
-        "detail": "The Sun is about 400 times wider and 390 times farther from Earth than the Moon: about 1.39 million versus 3,475 kilometres wide; 149.6 million versus 384,400 kilometres away on average."
-      },
-      {
-        "label": "Mass and light",
-        "detail": "The Sun has about 27 million times the Moon's mass and looks around 400,000 times brighter than a full Moon from Earth; moonlight is reflected sunlight."
-      },
-      {
-        "label": "Different effects of gravity",
-        "detail": "The Sun attracts Earth about 178 times more strongly, yet the Moon has about 2.2 times the Sun's tide-generating influence."
-      }
-    ],
-    "reveal": {
-      "label": "The surprise",
-      "detail": "Distance cancels out the enormous diameter difference, while proximity makes the much less massive Moon the stronger tide-maker. During an eclipse, the alignment also lets scientists investigate otherwise hidden features of the Sun and how wildlife responds to a sudden loss of daylight."
-    },
-    "audioSrc": "audio/natural-experiments/sun-moon-two-giants.mp3",
-    "scriptParagraphs": [
-      "One afternoon in April 2024, people across North America heard barred owls calling. It sounded like dusk, but the clock said daytime. The Moon had moved in front of the Sun.",
-      "How uncanny. How could the Moon hide a star?",
-      "I want measurements. In photographs taken at the same magnification, both circles look about the same width. Does that mean they're the same size?",
-      "Make a guess. NASA measures the Moon at about 3,475 kilometres across. The Sun is about 1.4 million kilometres across.",
-      "Four hundred times wider!",
-      "Like a mountain in the distance. My thumb can hide a mountain, but it doesn't make the mountain small.",
-      "The Sun is also nearly four hundred times farther away. Imagine a one-centimetre marble, just over a metre from you. On that scale, the Sun would be a four-metre ball nearly half a kilometre away. Use models or photographs, not the real Sun.",
-      "Four hundred across, four hundred high, four hundred deep. Sixty-four million Moon volumes! Does the Sun have sixty-four million times the mass?",
-      "About twenty-seven million times. The Moon is rock; the Sun is mostly extremely hot hydrogen and helium. Its average density is less than half the Moon's.",
-      "And the Moon only reflects sunlight. Even their light is different.",
-      "Sunlight takes eight minutes and twenty seconds to reach Earth; reflected moonlight takes just over a second. The Sun looks roughly four hundred thousand times brighter than a full Moon.",
-      "Then surely the Sun controls the ocean tides. Twenty-seven million times the mass ought to settle it.",
-      "NOAA, the American ocean research agency, calculates that the Sun pulls on Earth about 178 times harder than the Moon does. Yet the Moon's tide-making influence is more than twice the Sun's.",
-      "Wait. How can a weaker pull make bigger tides?",
-      "Imagine Earth with a dot on either side and one in the middle. The nearby Moon pulls harder on the nearest dot than the distant one. That difference stretches Earth and its oceans slightly. The distant Sun pulls on Earth more strongly, but its pull changes less from one side to the other.",
-      "It's not just how hard you pull. It's how differently you pull.",
-      "Yes. Move the same object twice as far away and its overall gravity drops to a quarter. Its tide-making effect drops to an eighth. Distance matters even more for tides.",
-      "So the Moon wins at making tides, not at overall gravity.",
-      "Sometimes the Moon's circle is just large enough to hide the Sun's bright face. Sometimes it's farther away and leaves a bright ring. Its tilted orbit usually keeps the two disks from lining up.",
-      "What becomes visible when that glare disappears?",
-      "The faint outer atmosphere, called the corona. In 1868, eclipse observations helped scientists find evidence of helium, twenty-seven years before it was identified on Earth.",
-      "The stuff in balloons? We discovered it in the Sun first?",
-      "In 1919, an eclipse let scientists photograph stars next to the Sun. Tiny shifts in their apparent positions supported Einstein's prediction that gravity bends light. Later experiments tested it more precisely.",
-      "The Moon hid one thing so we could see another. I like that.",
-      "What about those owls? Could we test whether darkness changed their behaviour?",
-      "Researchers studied recordings from 873 locations, covering 181 bird species. In the 2023 and 2024 eclipses, most species called more where seventy to ninety-three percent of the Sun was blocked. Above ninety-four percent, many became quieter, while nocturnal and large-eyed birds tended to call more.",
-      "Ninety and ninety-five sound almost the same. Apparently birds notice the difference.",
-      "It suggests a threshold, not a rule for every bird. Compare the same species at different places, and check weather and time of day.",
-      "Nature switched off the light for a few minutes. We investigated something we couldn't easily test ourselves.",
-      "One more comparison. A solar year is about 365 days. Twelve lunar cycles total about 354 days. Calendars follow one clock or reconcile both. Western Christianity calculates Easter using a church calendar that brings together the spring equinox and a tabulated full Moon.",
-      "Eleven days missing! The two clocks don't agree.",
-      "Laser measurements show the Moon is moving away by 3.8 centimetres a year. In roughly six hundred million years or more, total solar eclipses are expected to disappear.",
-      "So the sky we know is a moment in a much longer story.",
-      "Next time two things look alike, ask: what hidden difference would change the comparison?"
-    ],
-    "dialogueSegments": [
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "One afternoon in April 2024, people across North America heard barred owls calling. It sounded like dusk, but the clock said daytime. The Moon had moved in front of the Sun.",
-        "audioText": "[thoughtfully] One afternoon in April 2024, people across North America heard barred owls calling. It sounded like dusk, but the clock said daytime. The Moon had moved in front of the Sun."
-      },
-      {
-        "role": "paxten",
-        "speaker": "Paxten",
-        "text": "How uncanny. How could the Moon hide a star?",
-        "audioText": "[wondering] How uncanny. How could the Moon hide a star?"
-      },
-      {
-        "role": "audrey",
-        "speaker": "Audrey",
-        "text": "I want measurements. In photographs taken at the same magnification, both circles look about the same width. Does that mean they're the same size?"
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "Make a guess. NASA measures the Moon at about 3,475 kilometres across. The Sun is about 1.4 million kilometres across."
-      },
-      {
-        "role": "audrey",
-        "speaker": "Audrey",
-        "text": "Four hundred times wider!",
-        "audioText": "[surprised] Four hundred times wider!"
-      },
-      {
-        "role": "paxten",
-        "speaker": "Paxten",
-        "text": "Like a mountain in the distance. My thumb can hide a mountain, but it doesn't make the mountain small."
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "The Sun is also nearly four hundred times farther away. Imagine a one-centimetre marble, just over a metre from you. On that scale, the Sun would be a four-metre ball nearly half a kilometre away. Use models or photographs, not the real Sun."
-      },
-      {
-        "role": "audrey",
-        "speaker": "Audrey",
-        "text": "Four hundred across, four hundred high, four hundred deep. Sixty-four million Moon volumes! Does the Sun have sixty-four million times the mass?"
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "About twenty-seven million times. The Moon is rock; the Sun is mostly extremely hot hydrogen and helium. Its average density is less than half the Moon's."
-      },
-      {
-        "role": "paxten",
-        "speaker": "Paxten",
-        "text": "And the Moon only reflects sunlight. Even their light is different."
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "Sunlight takes eight minutes and twenty seconds to reach Earth; reflected moonlight takes just over a second. The Sun looks roughly four hundred thousand times brighter than a full Moon."
-      },
-      {
-        "role": "audrey",
-        "speaker": "Audrey",
-        "text": "Then surely the Sun controls the ocean tides. Twenty-seven million times the mass ought to settle it."
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "NOAA, the American ocean research agency, calculates that the Sun pulls on Earth about 178 times harder than the Moon does. Yet the Moon's tide-making influence is more than twice the Sun's.",
-        "audioText": "[incredulous] NOAA, the American ocean research agency, calculates that the Sun pulls on Earth about 178 times harder than the Moon does. Yet the Moon's tide-making influence is more than twice the Sun's."
-      },
-      {
-        "role": "audrey",
-        "speaker": "Audrey",
-        "text": "Wait. How can a weaker pull make bigger tides?"
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "Imagine Earth with a dot on either side and one in the middle. The nearby Moon pulls harder on the nearest dot than the distant one. That difference stretches Earth and its oceans slightly. The distant Sun pulls on Earth more strongly, but its pull changes less from one side to the other."
-      },
-      {
-        "role": "paxten",
-        "speaker": "Paxten",
-        "text": "It's not just how hard you pull. It's how differently you pull."
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "Yes. Move the same object twice as far away and its overall gravity drops to a quarter. Its tide-making effect drops to an eighth. Distance matters even more for tides."
-      },
-      {
-        "role": "audrey",
-        "speaker": "Audrey",
-        "text": "So the Moon wins at making tides, not at overall gravity."
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "Sometimes the Moon's circle is just large enough to hide the Sun's bright face. Sometimes it's farther away and leaves a bright ring. Its tilted orbit usually keeps the two disks from lining up."
-      },
-      {
-        "role": "paxten",
-        "speaker": "Paxten",
-        "text": "What becomes visible when that glare disappears?",
-        "audioText": "[curious] What becomes visible when that glare disappears?"
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "The faint outer atmosphere, called the corona. In 1868, eclipse observations helped scientists find evidence of helium, twenty-seven years before it was identified on Earth."
-      },
-      {
-        "role": "audrey",
-        "speaker": "Audrey",
-        "text": "The stuff in balloons? We discovered it in the Sun first?"
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "In 1919, an eclipse let scientists photograph stars next to the Sun. Tiny shifts in their apparent positions supported Einstein's prediction that gravity bends light. Later experiments tested it more precisely."
-      },
-      {
-        "role": "paxten",
-        "speaker": "Paxten",
-        "text": "The Moon hid one thing so we could see another. I like that."
-      },
-      {
-        "role": "audrey",
-        "speaker": "Audrey",
-        "text": "What about those owls? Could we test whether darkness changed their behaviour?"
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "Researchers studied recordings from 873 locations, covering 181 bird species. In the 2023 and 2024 eclipses, most species called more where seventy to ninety-three percent of the Sun was blocked. Above ninety-four percent, many became quieter, while nocturnal and large-eyed birds tended to call more."
-      },
-      {
-        "role": "audrey",
-        "speaker": "Audrey",
-        "text": "Ninety and ninety-five sound almost the same. Apparently birds notice the difference."
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "It suggests a threshold, not a rule for every bird. Compare the same species at different places, and check weather and time of day."
-      },
-      {
-        "role": "paxten",
-        "speaker": "Paxten",
-        "text": "Nature switched off the light for a few minutes. We investigated something we couldn't easily test ourselves."
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "One more comparison. A solar year is about 365 days. Twelve lunar cycles total about 354 days. Calendars follow one clock or reconcile both. Western Christianity calculates Easter using a church calendar that brings together the spring equinox and a tabulated full Moon."
-      },
-      {
-        "role": "audrey",
-        "speaker": "Audrey",
-        "text": "Eleven days missing! The two clocks don't agree."
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "Laser measurements show the Moon is moving away by 3.8 centimetres a year. In roughly six hundred million years or more, total solar eclipses are expected to disappear."
-      },
-      {
-        "role": "paxten",
-        "speaker": "Paxten",
-        "text": "So the sky we know is a moment in a much longer story.",
-        "audioText": "[softly] So the sky we know is a moment in a much longer story."
-      },
-      {
-        "role": "narrator",
-        "speaker": "Narrator",
-        "text": "Next time two things look alike, ask: what hidden difference would change the comparison?"
-      }
-    ],
-    "sources": [
-      {
-        "label": "NASA Sun Fact Sheet and Planetary Fact Sheet",
-        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
-        "note": "Solar mass, volume, radius and average density; lunar values compared using NASA's Planetary Fact Sheet."
-      },
-      {
-        "label": "NASA Planetary Fact Sheet",
-        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
-        "note": "Moon diameter, density, mass and Earth comparison; ratios computed from rounded measurements."
-      },
-      {
-        "label": "NASA, Sun Facts",
-        "url": "https://science.nasa.gov/sun/facts/",
-        "note": "Solar composition and light production."
-      },
-      {
-        "label": "NASA, Eclipses and the Moon",
-        "url": "https://science.nasa.gov/Moon/eclipses/",
-        "note": "Nearly equal angular diameters, about 400-fold size and distance ratios, tilted lunar orbit, total versus annular eclipses and estimated future end of total eclipses."
-      },
-      {
-        "label": "NASA, What Is a Light-Day?",
-        "url": "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/",
-        "note": "One-way average light travel times: Moon about 1.3 seconds and Sun about 8 minutes 20 seconds."
-      },
-      {
-        "label": "Sloan Digital Sky Survey, Magnitudes",
-        "url": "https://voyages.sdss.org/preflight/light/magnitudes/",
-        "note": "Sun's apparent brightness relative to the full Moon, about 400,000 times as intense at Earth."
-      },
-      {
-        "label": "NOAA, What Causes Tides?",
-        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html",
-        "note": "Sun/Moon mass ratio and gravitational and tide-generating forces; inverse-square versus inverse-cube distance scaling."
-      },
-      {
-        "label": "NASA, Solar Science Timeline",
-        "url": "https://www.nasa.gov/history/spots-waves-and-wind-a-solar-science-timeline-full-text/",
-        "note": "1868 solar spectral evidence of helium and its identification on Earth in 1895."
-      },
-      {
-        "label": "Royal Society, Bending Space–Time (2015)",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4360090/",
-        "note": "1919 eclipse observations favored Einstein's prediction for light deflection; instrumentation, uncertainty and later tests."
-      },
-      {
-        "label": "Cornell Lab of Ornithology, During Eclipse Birds Soared Less, Hooted More",
-        "url": "https://news.cornell.edu/stories/2024/04/during-eclipse-birds-soared-less-hooted-more",
-        "note": "Reported barred owl calls during the April 2024 eclipse; preliminary observations, not proof of what a specific owl perceived."
-      },
-      {
-        "label": "Photic Niche Explains Avian Behavioral Responses to Solar Eclipses (2026)",
-        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.73090",
-        "note": "181 species at 873 locations; observed vocalization patterns in the 2023 and 2024 eclipses, with quieting above 94% obscuration and different responses by photic niche."
-      },
-      {
-        "label": "Nilsson et al., Aeroecology of a Solar Eclipse (2018)",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6283920/",
-        "note": "Radar observations before and during the 2017 eclipse, showing daytime aerial activity decreased without an ordinary dusk-level increase in nocturnal activity."
-      },
-      {
-        "label": "U.S. Naval Observatory, Introduction to Calendars",
-        "url": "https://aa.usno.navy.mil/faq/calendars",
-        "note": "Day, month, solar year, lunar and lunisolar calendars and reconciliation strategies."
-      },
-      {
-        "label": "U.S. Naval Observatory, The Date of Easter",
-        "url": "https://aa.usno.navy.mil/faq/easter",
-        "note": "Western ecclesiastical Easter calculations use a fixed March 21 equinox and tabulated ecclesiastical full Moon, not necessarily astronomical observations."
-      },
-      {
-        "label": "NASA, Apollo Experiment That Keeps on Giving",
-        "url": "https://www.nasa.gov/missions/apollo/apollo-11/the-apollo-experiment-that-keeps-on-giving/",
-        "note": "Lunar laser ranging measures approximately 3.8 centimetres per year of lunar recession."
-      },
-      {
-        "label": "NASA, Eclipse Viewing Safety",
-        "url": "https://science.nasa.gov/eclipses/safety/",
-        "note": "For home demonstrations use photographs or ordinary models rather than staring at the Sun. Always use proper solar viewing protection except during confirmed totality, with adult supervision for children."
       }
     ]
   },

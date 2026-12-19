@@ -29,6 +29,7 @@ secrets.
 
 ## Comparative Mysteries Included
 
+- Sun and Moon, `Why Does the Moon Make Stronger Tides Than the Sun?` ([script and evidence notes](docs/investigations/sun-moon-two-giants.md))
 - Roger Federer, `Why Did Federer Win 82% of Matches but Only 54% of Points?` ([script, calculation, and source notes](docs/investigations/federer-small-edges.md))
 - Apollo 11 and Artemis II, `Why Is Going Back to the Moon Still So Hard?` ([comparison and source notes](docs/investigations/apollo-11-artemis-ii.md))
 
@@ -67,6 +68,7 @@ The web player expects:
 - `audio/diamond-of-darkhold.mp3`
 - `audio/and-then-there-were-none.mp3`
 - `audio/natural-experiments/apollo-11-artemis-ii.mp3`
+- `audio/natural-experiments/sun-moon-two-giants.mp3`
 - `audio/natural-experiments/federer-small-edges.mp3`
 - `audio/natural-experiments/korea-japan-christianity.mp3`
 - `audio/natural-experiments/new-york-los-angeles-transit-cars.mp3`
