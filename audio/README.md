@@ -21,6 +21,7 @@ Expected files:
 - `and-then-there-were-none.mp3`
 - `natural-experiments/apollo-11-artemis-ii.mp3`
 - `natural-experiments/sun-moon-two-giants.mp3`
+- `natural-experiments/ants-wild-mammals-birds.mp3`
 - `natural-experiments/federer-small-edges.mp3`
 - `natural-experiments/korea-japan-christianity.mp3`
 - `natural-experiments/new-york-los-angeles-transit-cars.mp3`

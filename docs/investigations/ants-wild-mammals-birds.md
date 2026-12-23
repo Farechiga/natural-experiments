@@ -1,165 +1,99 @@
-# The Invisible Majority
-## Why Do Tiny Ants Outweigh All Wild Mammals and Birds Combined?
+# How Can Tiny Ants Rival All Wild Mammals and Birds?
 
-Comparative mystery • 745 spoken words • Narrator, Audrey and Paxten • Research checked December 18, 2026
+The Invisible Majority · Comparative mystery · 690 spoken words · Recording: 4 minutes 33 seconds · Narrator, Audrey and Paxten · Facts checked December 22, 2026
 
-## Step 1 — Research and narrative development
+## Recording script
 
-### A scale shock that survives a change of measurement
+**Narrator:** An elephant crosses the grassland. Beneath its feet, an ant carries a scrap of food. Both need somewhere to live, something to eat, and a way to raise young. Now gather every ant on Earth. Could those tiny bodies rival all the wild mammals and birds put together?
 
-| Measure | Rounded comparison | What it means |
-|---|---|---|
-| Individual ants alive at a time | 20 quadrillion | A count estimate, not annual births or cumulative generations. |
-| Ants per person | 2.5 million | 20 quadrillion divided by a round reference population of 8 billion. |
-| Counting them | 634 million years | 20 quadrillion seconds divided by 365.25 days/year. |
-| Wild birds | Median estimate: 50 billion | Approximately 400,000 ants per wild bird using two independent central estimates. The bird estimate is especially uncertain; do not claim an exact ratio. |
-| Ant carbon biomass | 12.3 Mt C | About 12 million metric tonnes of carbon in living ant bodies, not whole wet weight. |
-| Wild mammal carbon biomass | ~7 Mt C | Includes marine mammals such as whales. |
-| Wild bird carbon biomass | ~2 Mt C | Excludes domesticated birds. |
-| Combined wild mammal and wild bird carbon biomass | ~9 Mt C | The ant estimate is about 1.4 times this benchmark; uncertainty matters. |
-| Human carbon biomass | ~60 Mt C | Humans alone have around five times the ant carbon mass, so scope matters. |
-| Ant species | ~14,260 valid living species | One highly diverse family, not a single species or one worldwide colony. |
+**Audrey:** Including whales? I would put the whales on the team before making any predictions.
 
-The two independent abundance estimates (2022 ants; 2021 birds) are different studies and snapshot approximations. Schultheiss et al. combined 489 studies and reported 19.8 ±5 quadrillion individuals and 12.3 ±3.1 Mt C (mean ± SEM), explicitly noting that some hard-to-sample subterranean ants were not included. The older global carbon-biomass benchmarks have considerable uncertainty. Greenspoon et al. (2023) estimated ~20 Mt terrestrial and ~40 Mt marine wild mammals by **wet weight**, which cannot be substituted directly into this carbon comparison. Therefore the defensible reveal is that the ant study's central estimates exceed the *combined* wildlife carbon benchmark; not that ants categorically outweigh absolutely every mammal and bird, or that the exact margin is known.
+**Paxten:** But we can see a whale. How many ants are hiding under everything?
 
-### Why might such a lopsided distribution arise?
+**Narrator:** In 2022, researchers writing in the Proceedings of the National Academy of Sciences combined four hundred eighty-nine studies. They estimated twenty quadrillion ants. Picture eight billion people, each with two and a half million ants beside them.
 
-The world does not require equal populations of every kind of creature. The number of individuals an environment supports depends on body size, energy and space, food sources, habitat, reproduction, competition, and history.
+**Paxten:** Even beside me? I was picturing a little line. That is not a little line.
 
-- **Small size explains part of the numerical contrast.** A seed husk, bit of dead wood or tiny insect can be a resource or habitat for ants, where a large animal could neither fit nor obtain enough energy. Smaller animals generally need less total food per individual (not necessarily less per kilogram). Mass and influence still need separate measurements.
-- **Division of labor and family cooperation amplify the advantage.** In most ant societies, queens produce offspring and workers gather food, maintain the nest, defend it and care for larvae. Many workers do not reproduce themselves; helping raise related offspring can help inherited traits persist. Chemical signals coordinate foraging and defense without an individual issuing every command. Some ant species and colonies have more complex reproductive and cooperative arrangements. This is not a universal ant blueprint.
-- **A long, branching evolutionary history opens many opportunities.** Ants originated in the Cretaceous and diversified into more than 14,000 described living species. Research suggests that ants adapted to changing habitats as flowering plants spread. Different species consume insects, seeds, nectar, fungi and other resources. Some cultivate fungi: the Smithsonian's 2024 reconstruction places the beginnings of that agriculture around the end-Cretaceous extinction 66 million years ago. It is a dated evolutionary inference, not an observed historical event.
-- **The population is uneven.** The 2022 study found particularly high leaf-litter ant densities in warm tropical and subtropical regions; densities vary significantly by habitat and sampling method. There is no evidence for a constant ant-to-bird or ant-to-mammal requirement across ecosystems.
-- **Visible wildlife is not an untouched benchmark.** The 2018 biomass synthesis found that human beings and their domesticated mammals account for the great majority of mammalian carbon. Whaling, land conversion and other human influences affect modern wild populations. The observed ant:vertebrate ratio is not a timeless or divinely measurable optimum.
+**Audrey:** Still, counting isn't weighing. A million crumbs don't necessarily outweigh a cake.
 
-### What would be missing if ants were gone?
+**Narrator:** Scientists use carbon, one of the ingredients of living bodies, as a common measure. That leaves out water. Ants contain an estimated twelve million tonnes of carbon. Updated mammal estimates put wild mammals and birds together in roughly that same range.
 
-| Ecological function | Concrete illustration | Evidence and caution |
-|---|---|---|
-| Food redistribution | Ants carry dead insects, sugars and seeds from the forest floor to nests. | Griffiths et al. (2018) suppressed ants in approximately hectare-sized Malaysian plots and used barriers to separate groups of animals. In the full-access comparison, ants accounted for 52% of bait removal, vertebrates 24%, and other invertebrates the rest. Other organisms did not fully replace the missing contribution. Baits proxy resource transport; not a census of every nutrient. |
-| Soil engineering | Digging chambers and moving organic matter changes soil structure, nutrients, root growth and water movement. | Wu et al. (2025) synthesized 12,975 observations across 1,047 studies of ants, termites and earthworms on six continents. Ant engineering effects were particularly important in some low-productivity mid-latitude settings. |
-| Soil carbon | Nests concentrate organic material and ants and microbes respire. | Wang et al. (2026) found 22% higher soil organic carbon and 84% higher CO₂ emissions in ant-associated vs adjacent ant-free locations across their meta-analysis. These are relative site effects, not a global net carbon benefit. |
-| Seeds and forests | Some trilliums, violets, bloodroot and other woodland plants attach nutrient-rich rewards to seeds; ants carry them to new places. | Illinois DNR and ant–seed research document seed dispersal; other ants eat seeds or remove the reward without useful dispersal. |
-| Food for birds | A Northern Flicker, a familiar North American woodpecker, often feeds on the ground rather than the tree, collecting ants and other insects. | Cornell Lab describes its ant-rich diet; not every bird depends on ants and flickers eat other foods as well. |
-| Plant defenses and large-animal food webs | Some trees offer shelter and food; resident ants deter herbivores. | Kamaru et al. (2024) researched native and invasive ant relationships with whistling-thorn trees, elephants, lions and zebra in Kenya. This is the strongest narrative payoff. |
-| Harmful or disruptive interactions | An invasive ant can displace a native guard without replacing its ecological function. | Ant abundance is not always a benefit. The identity of the ants and their relationships with other organisms matter. |
+**Audrey:** So it's close? We shouldn't announce that the ants definitely win?
 
-### The second reveal: in Kenya, a tiny ant changed a lion's hunt
+**Narrator:** Right. An older comparison put ants ahead, but the estimates have changed, and they're uncertain. Whales count; people and farm animals don't. The surprise is that ants belong in the same league at all.
 
-At Kenya's Ol Pejeta Conservancy, native ants defend whistling-thorn trees. Invasive big-headed ants displaced them but did not provide equivalent defense. Elephants damaged more trees, reducing cover for ambush predators. Using field experiments, tracked lions and confirmed kill sites, researchers estimated that zebra-kill occurrence at the typical visibility of uninvaded savanna was 0.62, compared with 0.22 in invaded savanna, about 2.87 times as high. Lions apparently shifted toward hunting buffalo. This is a modeled local relationship, not a per-hunt rate or a claim about all African lions.
+**Paxten:** The ground suddenly feels much more crowded. Why are there so many?
 
-The remarkable lesson is not that ants deliberately protect zebras. Nor is it that ants outcompete lions in a contest. They change the physical setting in which elephants and lions act. A tiny change in one partnership can cascade into the behavior of much larger animals.
+**Narrator:** Being tiny helps. An ant needs less food than an elephant and can shelter inside a twig. But plenty of insects are small. Ants also have colonies: workers gather food, care for young and defend the nest, while queens lay eggs.
 
-### Why would God or evolution allow this ratio?
+**Audrey:** Does the queen tell everybody what to do?
 
-There are distinct but complementary kinds of question:
+**Narrator:** No. Workers respond to one another and their surroundings. Many leave chemical trails that others follow to food. Cooperation can help a colony raise more young. Over generations, inherited traits that help reproduction can spread. Evolution doesn't aim for a particular number of ants.
 
-- **Evolutionary mechanism:** Variation in inherited traits, the success of cooperative colonies, access to resources, and millions of years of adaptation contribute to ants' abundance. Natural selection has no goal of producing a perfectly balanced global ratio, or of serving other species. Ants can benefit from their own activities while other organisms benefit, suffer or adapt.
-- **Ecosystem function:** Huge numbers of very small bodies are capable of doing tiny, dispersed jobs simultaneously in countless places—moving seeds, material and nutrients, capturing prey, or interacting with plants. Many of these functions operate at the scale of pores, twigs and leaves, where an elephant cannot substitute. There is no demonstrated single required number of ants; ecosystem roles vary by species, climate and place.
-- **Christian reflection:** Catholic teaching (Catechism §§339–341) sees particular goodness in creatures and recognizes that creatures depend on one another. Its examples of the Sun and Moon, the eagle and sparrow, and a large tree and a little flower are especially resonant following the celestial episode. Proverbs 6:6–8 invites us to observe the ant and learn wisdom. The scientific data cannot establish why God chose any particular ratio; the theological perspective asks how one might understand and care for a creation in which radically different beings are interconnected. It need not be framed as a rival empirical mechanism.
+**Paxten:** But if there were fewer, would the rest of the world notice?
 
-### What to leave in the wings
+**Narrator:** Researchers tested part of that question in a Malaysian rainforest. They reduced ants in some large plots and left others alone. They set out food baits, also using cages to keep animals with backbones away from some of them.
 
-The total bird count, bird-to-ant population ratio, tropical density gradient, direct soil-carbon figures and full evolutionary history are valuable research material, but the audio episode should not become a parade of numbers. Keep the count and mass contrast at the center; give Audrey time to challenge the comparison, Paxten time to picture the scale, and the Malaysian and Kenyan field studies time to reveal function. The Northern Flicker and woodland flowers give the child a way into the ecosystem closer to home.
+**Audrey:** To separate who was carrying the food away. Perhaps the other animals would just take over?
 
-## Step 2 — Recording script
+**Narrator:** They didn't fully make up the difference. When all groups could reach the food, ants accounted for more than half the bait removed. Carrying food also moves nutrients. That's evidence from one forest experiment, not a rule for every forest.
 
-**Narrator:** An elephant walks across African grasslands. An ant crosses the same ground. Both need food, shelter and a way to raise young. Imagine a balance weighing every ant on Earth against every wild mammal and bird. Which side goes down?
+**Paxten:** Little journeys everywhere. Could they change anything for our elephant?
 
-**Audrey:** The mammals and birds, obviously. You have elephants, whales, ostriches. I mean, how much can an ant possibly weigh?
+**Narrator:** In Kenya, some native ants defend thorn trees by attacking animals that browse them. Then invasive big-headed ants arrived. They displaced the guards without protecting the trees in the same way.
 
-**Paxten:** Let me think. There might be a great many ants we never see.
+**Audrey:** So the elephants could eat more of the trees?
 
-**Narrator:** In 2022, biologists writing in the Proceedings of the National Academy of Sciences combined 489 studies. Their estimate? Twenty quadrillion ants.
+**Narrator:** And damage them. Researchers compared invaded and uninvaded areas, including fenced plots that kept large plant-eaters out. The results supported a chain: losing ant guards allowed more elephant damage, leaving a more open landscape.
 
-**Audrey:** Twenty quadrillion. Wait. How many is that?
+**Paxten:** More open. Wouldn't that make it harder for a lion to hide?
 
-**Narrator:** About two and a half million ants for every person on Earth.
+**Narrator:** That's the next link. The team tracked lions and examined kill sites. Their model linked the invaded, more open habitat with fewer zebra kills. This study appeared in the journal Science. Tiny ants had helped shape the setting for a very large predator.
 
-**Paxten:** For me alone?
+**Audrey:** So simply having lots of ants isn't enough. It matters which ants, and what they do.
 
-**Narrator:** For you alone. Count one ant every second and you would still be counting more than six hundred million years later.
+**Paxten:** Could that be part of how God made the world? Even the big creatures depending on little ones?
 
-**Audrey:** But numbers aren't weight. We're still weighing ants against whales.
+**Narrator:** Catholic teaching invites us to see that interdependence. The Catechism pairs the eagle with the sparrow: creatures need one another. That is a reflection on meaning; our measurements can't tell us why God chose a particular number of ants.
 
-**Narrator:** Exactly. Scientists compared the carbon in their bodies, so they weren't just measuring water. Wild mammals and wild birds together: about nine million tonnes of carbon. Ants alone: about twelve million.
+**Audrey:** And being the biggest doesn't tell us who's making the biggest difference.
 
-**Audrey:** No. All the ants outweigh all the wild mammals and birds together?
+**Narrator:** Next time an ant crosses your path, follow it with your eyes. Where is it going? What is it carrying? And what else might change if it weren't there?
 
-**Narrator:** That's what the estimates suggest. The wildlife side includes whales, but not people or farm animals. Humans alone have about five times the ants' carbon. Remember, these are estimates.
+## Evidence and production notes
 
-**Paxten:** How uncanny. The ground under my feet suddenly feels crowded.
+The episode moves from abundance to ecological influence. Audrey checks units, uncertainty and the possibility that other animals could take over. Paxten makes the scale tangible and notices the connection between open ground and a lion's cover. The same three established voices carry all 28 turns.
 
-**Audrey:** Why so many? Is it simply because ants are small?
+### Correcting the original biomass headline
 
-**Narrator:** Partly. Tiny animals need much less food per individual than elephants. They can live in a crack, beneath leaves or inside a twig. But lots of insects are small. What else do ants have?
+| Comparison | Approximate carbon mass | How to interpret it |
+| --- | --- | --- |
+| Ants (2022) | 12.3 million tonnes | Estimate, with ±3.1 million tonnes SEM |
+| Wild mammals plus birds (older 2018 benchmark) | 7 + 2 = 9 million tonnes | The source of the original “ants outweigh them” headline |
+| Wild mammals (2023 estimate, converted) plus birds (2018) | (20 + 40) / 3 / 2 + 2 ≈ 12 million tonnes | Our rounded cross-study synthesis, not a newly measured equality |
 
-**Paxten:** They live together. Even one ant finding food can bring others.
+The mammal authors explicitly supply the approximate conversion from wet mass to dry mass to carbon in their Discussion. Raw wet weights cannot be compared directly with carbon mass. Large uncertainties and mixed reference dates make “rival” more defensible than a definite winner. Revising an estimate does not by itself show a change in populations. The comparison includes marine mammals and excludes humans, livestock and poultry. Modern wild populations also reflect human impacts; this is not an untouched or required ecological balance.
 
-**Narrator:** Many ants leave chemical trails that other workers follow. Inside the nest, workers feed the young and defend the colony, while queens lay eggs. Queens aren't managers giving orders. Many workers never reproduce themselves, but raising relatives helps pass along shared inherited traits.
+For the spoken scale illustration, 20 quadrillion / 8 billion = 2.5 million ants per person. Eight billion is an explicit reference population, not a claim about today's exact population. Counts, carbon biomass and ecological effects answer different questions.
 
-**Audrey:** So the colony can grow even when most of its ants aren't having babies.
+### What the field evidence supports
 
-**Narrator:** Yes. Over millions of years, ants evolved many ways to find food. Some even grow their own fungus gardens. Smithsonian researchers traced the beginnings of that farming to around sixty-six million years ago.
+The Malaysian study manipulated ant access in approximately hectare-sized plots and used cages to exclude vertebrates. Its bait-removal result supports a local role in redistributing resources; it does not measure all decomposition or all nutrient movement globally.
 
-**Paxten:** Before there were people to plant gardens! But do other creatures need all these ants?
+The Kenyan work combines experimental large-herbivore exclusion with invasion comparisons and observational lion data. It supports a mechanism, without randomly assigning the whole food web. The script omits the original numerical kill-probability contrast to avoid confusing modeled kill occurrence with per-hunt success. Different ant species can have different effects.
 
-**Narrator:** The Northern Flicker, a woodpecker, digs for ants, its main food. But let's go to a forest in Malaysia. Researchers placed food baits on the forest floor, reduced the ants in some large plots, and used cages to keep bigger animals away from certain baits.
+Small size and cooperation help explain successful colonies without implying that natural selection plans ecosystem services or targets a global population ratio. The short Catholic reflection preserves the original research's question of meaning while keeping it distinct from the measurements.
 
-**Audrey:** So they could find out who was actually carrying away food.
+Allow a pause after “twenty quadrillion” and after the carbon comparison. Audrey's whale question should sound careful and lightly amused. Let Paxten discover the lion connection before the narrator explains the tracking evidence. The final questions invite observation, not handling ants or disturbing nests.
 
-**Narrator:** Right. Of the food removed when all groups had access, ants accounted for about fifty-two percent; animals with backbones, twenty-four percent. Other animals didn't fully replace the missing ants' work. Moving food to nests also moves nutrients.
+Broader research and unused leads are preserved in [the background research](../research/ants-background-research.md).
 
-**Paxten:** And when they dig tunnels, they change the ground?
+## Sources
 
-**Narrator:** Yes. A worldwide review found that ant nests can enrich the soil with nutrients, helping plants grow. Some woodland flowers even offer ants a little edible package attached to their seeds. The ants carry them away, eat the reward and leave the seed.
-
-**Audrey:** Could ants really affect something as big as an elephant?
-
-**Narrator:** In Kenya, native ants defend thorn trees by attacking animals that try to eat them. An invasive ant displaced those guards. Elephants damaged more trees, and lions lost the cover they used for ambushes.
-
-**Paxten:** So a zebra might spot a lion because a different kind of ant lives in the tree?
-
-**Narrator:** That's the chain scientists investigated. Their model estimated that zebra kills were nearly three times as likely in typical native-ant habitat as in invaded habitat. Lions apparently shifted toward hunting buffalo.
-
-**Audrey:** The ants weren't even hunting zebras!
-
-**Paxten:** Could there be a reason God made the world with so many creatures that depend on the little ones?
-
-**Narrator:** Evolution explains how traits that help ants and their relatives reproduce can spread. It doesn't aim for a particular number of ants. Catholic teaching says God wills creatures to depend on one another. The Catechism gives us the eagle and the sparrow. Science can't calculate God's purpose from a ratio.
-
-**Audrey:** And not every ant helps every other animal.
-
-**Narrator:** Exactly. We have to look at what each kind actually does. Next time you look at an animal, ask a different question. Not just how big is it, but what else would change if it were gone?
-
-## Production direction (not spoken)
-
-- Let Audrey's first guess sound certain rather than silly.
-- Give Dad's 'Twenty quadrillion ants' one beat of silence before Audrey responds. Give the 'twelve million' reveal a longer beat; don't race to the explanation. The short exchange with Paxten ('For me alone?') makes the scale personal.
-- Audrey challenges the denominator, the mechanism and the counterexample. Paxten has room to picture the ecosystem and ask the theological question.
-- The Malaysian experiment should feel like a detective testing a suspect; the Kenyan chain should unfold one link at a time.
-- Target approximately five-and-a-half to six minutes, depending on the performers and pauses. Performance cues in the companion JSON are optional, not spoken words.
-- Final question transfers the method to other animals and ecosystems.
-
-## Sources and evidence notes
-
-1. [Schultheiss et al., The abundance, biomass, and distribution of ants on Earth (PNAS, 2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9546634/) — 489 studies; central estimate 19.8 quadrillion (±5 quadrillion SEM); 12.3 (±3.1) million tonnes dry carbon. Excludes insufficiently sampled subterranean ants; estimates are uncertain. Comparisons to wild birds, wild mammals and humans use carbon mass.
-2. [Bar-On, Phillips & Milo, The biomass distribution on Earth (PNAS, 2018)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6016768/) — Approximate carbon biomass: wild mammals 7 Mt C, wild birds 2 Mt C, humans 60 Mt C, livestock mammals about 100 Mt C, poultry about 5 Mt C. The comparison taxa are not all mammals and birds.
-3. [Callaghan, Nakagawa & Cornwell, Global abundance estimates for 9,700 bird species (PNAS, 2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8166167/) — Median global estimate around 50 billion wild birds with substantial uncertainty; order-of-magnitude population comparison, not a precise ratio.
-4. [Greenspoon et al., The global biomass of wild mammals (PNAS, 2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10013851/) — Newer estimates of about 20 Mt for land and 40 Mt for marine wild mammals are wet body mass, not carbon mass; cannot be directly substituted into the ant comparison.
-5. [Damuth, A macroevolutionary explanation for energy equivalence in the scaling of body size and population density (American Naturalist, 2007)](https://pubmed.ncbi.nlm.nih.gov/17427133/) — Larger animal species generally need more energy per individual and occur at lower population densities; this broad pattern does not determine the precise ant:biodiversity ratio.
-6. [Arizona State University, Ask A Biologist: Secrets of the Superorganism](https://askabiologist.asu.edu/explore/secrets-superorganism) — Colony division of labor, chemical signals and queens' reproductive function.
-7. [Suarez & Goodisman, Non-kin Cooperation in Ants (Frontiers in Ecology and Evolution, 2021)](https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2021.736757/full) — Related workers' indirect evolutionary benefits from aiding relatives; exceptions and wider cooperative mechanisms.
-8. [Ward, The Phylogeny and Evolution of Ants (Annual Review of Ecology, Evolution, and Systematics, 2014)](https://doi.org/10.1146/annurev-ecolsys-120213-091824) — Early Cretaceous origin of ants and diversification into most land ecosystems.
-9. [Ant systematics: past, present, and future (Insect Systematics and Diversity, 2025)](https://doi.org/10.1093/isd/ixaf025) — Taxonomic review finds about 14,260 valid living ant species; not all ants perform the same ecological functions.
-10. [Field Museum, Ants took over the world by following flowering plants out of prehistoric forests (2023)](https://www.fieldmuseum.org/about/press/ants-took-over-the-world-by-following-flowering-plants-out-of-prehistoric-forests) — Fossil, DNA and habitat evidence for ants' geographic diversification alongside flowering plants.
-11. [Smithsonian, Ant Agriculture Began 66 Million Years Ago in the Aftermath of the Asteroid That Doomed the Dinosaurs (2024)](https://www.si.edu/newsdesk/releases/ant-agriculture-began-66-million-years-ago-aftermath-asteroid-doomed-dinosaurs) — Phylogenetic reconstruction estimates fungal agriculture arose around 66 million years ago; some partnerships became obligate around 27 million years ago.
-12. [Griffiths et al., Ants are the major agents of resource removal from tropical rainforests (Journal of Animal Ecology, 2018)](https://pubmed.ncbi.nlm.nih.gov/28791685/) — Approximately hectare-sized plots in Sabah, Malaysia; ant suppression and vertebrate exclosures. Ants contributed 52% and vertebrates 24% of bait removal in open-access condition. No full functional compensation under exclusion. Bait removal is a proxy for nutrient redistribution.
-13. [Wu et al., Global engineering effects of soil invertebrates on ecosystem functions (Nature, 2025)](https://www.nature.com/articles/s41586-025-08594-y) — Meta-analysis of 12,975 observations across 1,047 studies, with ants, termites and earthworms. Ant engineering effects on soil N/P and plant performance were especially strong at some low-productivity mid-latitude environments.
-14. [Wang et al., A meta-analysis of ant-mediated effects on soil carbon cycling and organic matter stability (Nature Communications, 2026)](https://www.nature.com/articles/s41467-026-72626-y) — 2,232 observations, 136 studies; ant-associated sites had 22% more soil organic carbon storage and 84% higher CO₂ emissions compared to nearby ant-free sites. These are local relative effects, not a net global climate balance.
-15. [Illinois Department of Natural Resources, Flowers and Ants](https://dnr.illinois.gov/oi/baflowersandants.html) — Native woodland wildflowers such as bloodroot, trillium and violet have seeds with attached edible rewards that attract dispersing ants.
-16. [Cornell Lab of Ornithology, Northern Flicker](https://www.allaboutbirds.org/guide/northern_flicker/overview) — Northern Flickers often dig on the ground to eat ants, using a long tongue; accessible North American bird example.
-17. [Kamaru et al., Disruption of an ant-plant mutualism shapes interactions between lions and their primary prey (Science, 2024)](https://pubmed.ncbi.nlm.nih.gov/38271503/) — Kenya's Ol Pejeta Conservancy: invasive ants displaced native ant guards, elephant browsing increased, vegetation cover declined, and lions' zebra predation declined, apparently shifting toward buffalo.
-18. [Kamaru et al., full paper, Figure 4 (Science, 2024)](https://tpyoung.ucdavis.edu/sites/g/files/dgvnsk4821/files/inline-files/2024%20Kamaru%20Science%20BHA%20cascade.pdf) — Model-estimated probability of zebra-kill occurrence was 0.62 vs 0.22 at typical visibility of uninvaded vs invaded savanna (2.87-fold). Not a measured per-hunt success probability or universal ratio.
-19. [Catechism of the Catholic Church, paragraphs 339–341](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_5_heaven_and_earth.index.html) — Catholic account of the distinctive goodness and interdependence of created creatures. The sun/moon and eagle/sparrow are examples. Theological reflection, not a scientific estimate.
-20. [USCCB, Proverbs 6:6–8](https://bible.usccb.org/bible/proverbs/6) — Scriptural invitation to learn wisdom from ants' industriousness. Cultural and spiritual context, not an ecological measurement.
+- [Schultheiss et al., The abundance, biomass, and distribution of ants on Earth (PNAS, 2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9546634/) — Synthesis of 489 studies: 19.8 ±5 quadrillion ants and 12.3 ±3.1 million tonnes of carbon (mean ±SEM). Conservative global estimate with sampling gaps, not a census.
+- [Greenspoon et al., The global biomass of wild mammals (PNAS, 2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10013851/) — About 20 million tonnes of terrestrial and 40 million tonnes of marine mammal wet mass. Discussion converts wet to dry mass by dividing by 3, then to carbon by dividing by 2. These approximate conversions enable a like-unit comparison.
+- [Bar-On, Phillips & Milo, The biomass distribution on Earth (PNAS, 2018)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6016768/) — Table 1 estimates wild birds at 2 million tonnes of carbon and wild mammals at 7 million. The older combined 9-million-tonne benchmark explains the original headline; human and domestic-animal biomass is excluded.
+- [Arizona State University, Ask A Biologist: Secrets of the Superorganism](https://askabiologist.asu.edu/explore/secrets-superorganism) — Nesting places, division of labor, chemical communication and queens as egg-layers rather than commanders. Colony arrangements vary among species.
+- [Griffiths et al., Ants are the major agents of resource removal from tropical rainforests (Journal of Animal Ecology, 2018)](https://research-repository.uwa.edu.au/en/publications/ants-are-the-major-agents-of-resource-removal-from-tropical-rainf/) — Sabah field manipulation: ant suppression and vertebrate-exclusion cages. Ants accounted for 52% of bait removal under full access; other groups did not compensate under exclusion. Baits proxy resource movement.
+- [Kamaru et al., Disruption of an ant-plant mutualism shapes interactions between lions and their primary prey (Science, 2024)](https://tpyoung.ucdavis.edu/sites/g/files/dgvnsk4821/files/inline-files/2024%20Kamaru%20Science%20BHA%20cascade.pdf) — Ol Pejeta, Kenya: large-herbivore exclosures, ant-invasion comparisons, lion tracking and kill-site models support the ant–tree–elephant–cover–lion mechanism. Local evidence; not a global per-hunt success rate.
+- [Catechism of the Catholic Church, paragraphs 339–341](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_5_heaven_and_earth.index.html) — Paragraph 340 describes the interdependence of creatures, including eagle and sparrow. The episode distinguishes theological reflection from empirical measurement.
