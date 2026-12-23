@@ -1,5 +1,250 @@
 [
   {
+    "id": "cumulus-cloud-elephants",
+    "title": "How Can a Cloud Weigh as Much as a Hundred Elephants?",
+    "author": "Comparative mystery",
+    "lengthLabel": "investigation",
+    "focus": "A floating herd, tiny falling droplets, and the almost invisible particles that help a cloud begin.",
+    "framing": "Compare the liquid water in an illustrative cumulus cloud with large elephants, then ask why the droplets stay aloft and how much lighter particles help them form.",
+    "comparisonPoints": [
+      {
+        "label": "An enormous volume",
+        "detail": "A 1 km × 1 km × 1 km cloud contains one billion cubic metres. At an illustrative 0.5 grams of liquid water per cubic metre, its droplets total 500,000 kilograms."
+      },
+      {
+        "label": "A hundred large elephants",
+        "detail": "500,000 kg divided by a chosen 5,000 kg per elephant gives 100. Actual clouds and elephants vary. This counts condensed liquid water, excluding air and invisible water vapor."
+      },
+      {
+        "label": "How the water is divided",
+        "detail": "Tiny separate droplets settle slowly because of air resistance; rising air can carry them. Growth through collisions or ice processes can produce precipitation."
+      },
+      {
+        "label": "Small starting places",
+        "detail": "Suitable airborne particles help water vapor condense under ordinary atmospheric conditions. Their role is not proportional to their mass; they do not supply all the water."
+      }
+    ],
+    "reveal": {
+      "label": "The surprise",
+      "detail": "A cloud can contain a herd’s worth of liquid water without behaving like one heavy object. Tiny droplets explain its slow settling, and much smaller particles help explain how those droplets begin."
+    },
+    "audioSrc": "audio/natural-experiments/cumulus-cloud-elephants.mp3",
+    "scriptParagraphs": [
+      "A white cloud drifts above the grassland. Below it, an elephant plants one enormous foot on the ground. The elephant looks heavy. The cloud looks like something you could blow away. Which one holds more weight?",
+      "The elephant. Unless you have selected a very suspicious cloud.",
+      "I was looking for an elephant shape in the cloud. Now I'm wondering how many elephants could be hiding there.",
+      "Let's choose a puffy cumulus cloud, about a kilometre across, a kilometre long and a kilometre deep. The GLOBE science education program uses about half a gram of liquid water in each cubic metre for an example like this.",
+      "Half a gram? That hardly sounds worth weighing.",
+      "But our enormous box contains a billion cubic metres. Multiply those together: five hundred thousand kilograms of liquid water. Five hundred tonnes. Choose large elephants weighing five tonnes each, and that's a hundred elephants.",
+      "A whole herd, just passing over our heads.",
+      "Before I object: are we counting the air too?",
+      "Only the liquid droplets. The air and its invisible water vapor are extra. And this is an example, not a weight stamped on every cloud. Clouds come in different sizes and hold different amounts of water. Elephant sizes vary too.",
+      "Very well. My objection is gravity. Why doesn't five hundred tonnes of water fall on us?",
+      "Because it isn't one giant bucket. It's divided into countless tiny droplets, scattered through all that air. Gravity pulls on each droplet, but air resistance slows its fall. Tiny droplets settle very slowly, and rising air can carry them upward.",
+      "So they're not weightless. They're more like little things being carried along?",
+      "Yes. And the cloud keeps changing. Droplets form as water vapor condenses; others evaporate. The white shape can remain while the droplets inside it change.",
+      "Then what changes when it rains? The cloud doesn't suddenly remember gravity.",
+      "NOAA, America's ocean and atmosphere agency, describes one route: droplets collide and join. Larger drops fall faster, collecting others as they go. If they grow enough and survive the trip through the air below, rain reaches the ground. Ice can also help precipitation form in colder clouds.",
+      "Our herd comes down in little pieces. But how did the first droplets get there?",
+      "Here comes a much smaller clue. Under ordinary atmospheric conditions, cloud droplets form around tiny airborne particles. Scientists call these cloud condensation nuclei. Think of them as starting places for droplets, not little containers holding water.",
+      "What sort of particles?",
+      "Sea salt, smoke particles, bits of dust. Researchers at the University Corporation for Atmospheric Research also describe particles that form from gases. Some dissolve as droplets grow. They can contribute very little mass and still help water gather into a cloud.",
+      "Something too small to notice helps make something big enough to hide the Sun.",
+      "Then could we make a cloud just by throwing dust into the air?",
+      "Dust alone won't do it. You need water vapor and suitable conditions. Rising air expands and cools; with enough cooling, water can condense onto suitable particles. The particles help droplets begin. They don't supply the whole cloud's water.",
+      "Elephants throw dust over themselves. Could some of it ever travel up there?",
+      "It's possible for fine soil particles to travel through the atmosphere. But we haven't established that elephants make clouds. The link in the other direction is clearer: rain helps shape where elephants go. Researchers tracking nineteen herds in Zimbabwe found that migration departures were associated with rain farther along their routes.",
+      "Associated with it. That doesn't tell us exactly how they knew the rain was there.",
+      "Correct. The study doesn't settle their sensing mechanism, and some journeys ended in a return home when more rain failed to follow.",
+      "I like imagining the rain reaching the elephants, and little pieces of the ground traveling back into the sky.",
+      "Next time you watch a cloud, try two questions. How much is there altogether? And which tiny ingredients help it happen? The heaviest ingredient and the most important starting point may be very different things."
+    ],
+    "dialogueSegments": [
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "A white cloud drifts above the grassland. Below it, an elephant plants one enormous foot on the ground. The elephant looks heavy. The cloud looks like something you could blow away. Which one holds more weight?"
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "The elephant. Unless you have selected a very suspicious cloud."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "I was looking for an elephant shape in the cloud. Now I'm wondering how many elephants could be hiding there."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Let's choose a puffy cumulus cloud, about a kilometre across, a kilometre long and a kilometre deep. The GLOBE science education program uses about half a gram of liquid water in each cubic metre for an example like this."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Half a gram? That hardly sounds worth weighing."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "But our enormous box contains a billion cubic metres. Multiply those together: five hundred thousand kilograms of liquid water. Five hundred tonnes. Choose large elephants weighing five tonnes each, and that's a hundred elephants."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "A whole herd, just passing over our heads."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Before I object: are we counting the air too?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Only the liquid droplets. The air and its invisible water vapor are extra. And this is an example, not a weight stamped on every cloud. Clouds come in different sizes and hold different amounts of water. Elephant sizes vary too."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Very well. My objection is gravity. Why doesn't five hundred tonnes of water fall on us?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Because it isn't one giant bucket. It's divided into countless tiny droplets, scattered through all that air. Gravity pulls on each droplet, but air resistance slows its fall. Tiny droplets settle very slowly, and rising air can carry them upward."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "So they're not weightless. They're more like little things being carried along?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Yes. And the cloud keeps changing. Droplets form as water vapor condenses; others evaporate. The white shape can remain while the droplets inside it change."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Then what changes when it rains? The cloud doesn't suddenly remember gravity."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "NOAA, America's ocean and atmosphere agency, describes one route: droplets collide and join. Larger drops fall faster, collecting others as they go. If they grow enough and survive the trip through the air below, rain reaches the ground. Ice can also help precipitation form in colder clouds."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "Our herd comes down in little pieces. But how did the first droplets get there?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Here comes a much smaller clue. Under ordinary atmospheric conditions, cloud droplets form around tiny airborne particles. Scientists call these cloud condensation nuclei. Think of them as starting places for droplets, not little containers holding water."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "What sort of particles?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Sea salt, smoke particles, bits of dust. Researchers at the University Corporation for Atmospheric Research also describe particles that form from gases. Some dissolve as droplets grow. They can contribute very little mass and still help water gather into a cloud."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "Something too small to notice helps make something big enough to hide the Sun."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Then could we make a cloud just by throwing dust into the air?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Dust alone won't do it. You need water vapor and suitable conditions. Rising air expands and cools; with enough cooling, water can condense onto suitable particles. The particles help droplets begin. They don't supply the whole cloud's water."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "Elephants throw dust over themselves. Could some of it ever travel up there?"
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "It's possible for fine soil particles to travel through the atmosphere. But we haven't established that elephants make clouds. The link in the other direction is clearer: rain helps shape where elephants go. Researchers tracking nineteen herds in Zimbabwe found that migration departures were associated with rain farther along their routes."
+      },
+      {
+        "role": "audrey",
+        "speaker": "Audrey",
+        "text": "Associated with it. That doesn't tell us exactly how they knew the rain was there."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Correct. The study doesn't settle their sensing mechanism, and some journeys ended in a return home when more rain failed to follow."
+      },
+      {
+        "role": "paxten",
+        "speaker": "Paxten",
+        "text": "I like imagining the rain reaching the elephants, and little pieces of the ground traveling back into the sky."
+      },
+      {
+        "role": "narrator",
+        "speaker": "Narrator",
+        "text": "Next time you watch a cloud, try two questions. How much is there altogether? And which tiny ingredients help it happen? The heaviest ingredient and the most important starting point may be very different things."
+      }
+    ],
+    "sources": [
+      {
+        "label": "GLOBE, Watching Clouds",
+        "url": "https://www.globe.gov/explore-science/scientists-blog/archived-posts/sciblog/page/36/index.html",
+        "note": "Illustrative cumulus liquid-water content of 0.5 g/m³ and a cubic-kilometre volume; tiny droplets settle slowly. Indexed archive text was available during verification."
+      },
+      {
+        "label": "USGS Water Science School, How much does a cloud weigh?",
+        "url": "https://www.usgs.gov/media/images/how-much-does-a-cloud-weigh",
+        "note": "The familiar example gives about 1.1 million pounds, consistent with approximately 500,000 kg of condensed water. Not the total mass of cloud air and vapor."
+      },
+      {
+        "label": "South African National Parks, African vs Asian Elephants",
+        "url": "https://www.sanparks.org/conservation/parks/kruger/letaba-elephant-hall/learn-more/african-vs-asian-elephants",
+        "note": "Lists male African elephant masses of 4,000–6,300 kg. Five tonnes is an illustrative large adult, not the mean of all elephants."
+      },
+      {
+        "label": "NOAA, How Clouds Form",
+        "url": "https://www.noaa.gov/jetstream/clouds/how-clouds-form",
+        "note": "Cooling, condensation, evaporation and suitable solid or liquid airborne particles enable droplet formation; particles alone do not guarantee a cloud."
+      },
+      {
+        "label": "NOAA, Atmospheric Collisions",
+        "url": "https://www.noaa.gov/jetstream/global/learning-lesson-atmospheric-collisions",
+        "note": "Collision and coalescence grow liquid drops; larger drops fall faster and can collect smaller ones."
+      },
+      {
+        "label": "NOAA, Precipitation",
+        "url": "https://www.noaa.gov/jetstream/atmosphere/precipitation",
+        "note": "Small cloud droplets fall slowly; precipitation requires growth. Cold-cloud ice processes provide another route."
+      },
+      {
+        "label": "UCAR, Particles: Precursors of Clouds",
+        "url": "https://www2.acom.ucar.edu/news/particles-precursors-clouds",
+        "note": "Condensation nuclei can originate as dust, sea salt, soot or particles formed from gases. Small particle mass can matter greatly to droplet initiation."
+      },
+      {
+        "label": "Pandraud et al., Cueing on distant conditions before migrating does not prevent false starts (2022)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35279724/",
+        "note": "GPS study of 19 elephant herds in Hwange, Zimbabwe; departure timing related to distant rainfall. Some migrations reversed when subsequent rain was limited. Observational evidence does not identify the sensory mechanism."
+      }
+    ]
+  },
+  {
     "id": "ants-wild-mammals-birds",
     "title": "How Can Tiny Ants Rival All Wild Mammals and Birds?",
     "author": "Comparative mystery",

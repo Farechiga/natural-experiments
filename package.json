@@ -32,7 +32,8 @@
     "audio:darkhold": "node scripts/generate-audio.mjs --story diamond-of-darkhold",
     "audio:federer": "node scripts/generate-audio.mjs --collection natural-experiments --story federer-small-edges",
     "audio:sun-moon": "node scripts/generate-audio.mjs --collection natural-experiments --story sun-moon-two-giants",
-    "audio:ants": "node scripts/generate-audio.mjs --collection natural-experiments --story ants-wild-mammals-birds"
+    "audio:ants": "node scripts/generate-audio.mjs --collection natural-experiments --story ants-wild-mammals-birds",
+    "audio:clouds": "node scripts/generate-audio.mjs --collection natural-experiments --story cumulus-cloud-elephants"
   },
   "engines": {
     "node": ">=20"

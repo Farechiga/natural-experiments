@@ -29,6 +29,7 @@ secrets.
 
 ## Comparative Mysteries Included
 
+- Clouds and elephants, `How Can a Cloud Weigh as Much as a Hundred Elephants?` ([script and evidence notes](docs/investigations/cumulus-cloud-elephants.md))
 - Ants, `How Can Tiny Ants Rival All Wild Mammals and Birds?` ([script and evidence notes](docs/investigations/ants-wild-mammals-birds.md))
 - Sun and Moon, `Why Does the Moon Make Stronger Tides Than the Sun?` ([script and evidence notes](docs/investigations/sun-moon-two-giants.md))
 - Roger Federer, `Why Did Federer Win 82% of Matches but Only 54% of Points?` ([script, calculation, and source notes](docs/investigations/federer-small-edges.md))

@@ -4,6 +4,7 @@ Generated MP3 files belong here.
 
 Expected files:
 
+- `natural-experiments/cumulus-cloud-elephants.mp3`
 - `christmas-carol.mp3`
 - `tale-of-two-cities.mp3`
 - `cosi-fan-tutte.mp3`
